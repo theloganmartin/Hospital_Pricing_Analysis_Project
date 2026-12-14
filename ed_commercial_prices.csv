@@ -1,0 +1,391 @@
+hospital,payer_name,plan_name,cpt,negotiated_rate,setting,billing_class,modifiers,drug_unit_of_measurement,payment_methodology,source_record_count,insurance_type,standardized_payer,hospital_system
+Broomfield Hospital,Aetna,Commercial,99281,513.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Broomfield Hospital,Aetna,Commercial,99282,993.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Broomfield Hospital,Aetna,Commercial,99283,1745.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Broomfield Hospital,Aetna,Commercial,99284,3358.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Broomfield Hospital,Aetna,Commercial,99285,6045.0,outpatient,facility,,,case rate,4,Commercial,Aetna,UCHealth
+Broomfield Hospital,Anthem,HMO/PPO/BP,99281,757.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem,HMO/PPO/BP,99282,757.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem,HMO/PPO/BP,99283,2180.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem,HMO/PPO/BP,99284,4308.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem,HMO/PPO/BP,99285,4308.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem CU Trust,Commercial,99281,258.55,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem CU Trust,Commercial,99282,488.0,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem CU Trust,Commercial,99283,953.16,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem CU Trust,Commercial,99284,2241.84,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem CU Trust,Commercial,99285,3436.61,outpatient,facility,,,percent of total billed charges,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99281,719.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99282,719.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99283,2071.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99284,4093.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99285,4093.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee,HMO,99281,614.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee,HMO,99282,614.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee,HMO,99283,1508.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee,HMO,99284,2912.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee,HMO,99285,2912.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee High Deductible Health Plan,PPO,99281,403.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee High Deductible Health Plan,PPO,99282,945.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee High Deductible Health Plan,PPO,99283,2247.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee High Deductible Health Plan,PPO,99284,3648.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Employee High Deductible Health Plan,PPO,99285,5106.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Pathway,Commercial,99281,663.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Pathway,Commercial,99282,663.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Pathway,Commercial,99283,1629.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Pathway,Commercial,99284,3146.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Broomfield Hospital,Anthem Pathway,Commercial,99285,3146.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Broomfield Hospital,Cigna / Great West,Colorado Rockies,99281,442.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Colorado Rockies,99282,773.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Colorado Rockies,99283,1655.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Colorado Rockies,99284,2538.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Colorado Rockies,99285,3641.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,HMO/OAP/PPO,99281,404.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,HMO/OAP/PPO,99282,960.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,HMO/OAP/PPO,99283,2323.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,HMO/OAP/PPO,99284,3131.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,HMO/OAP/PPO,99285,3838.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Local Plus/SureFit/Connect,99281,320.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Local Plus/SureFit/Connect,99282,760.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Local Plus/SureFit/Connect,99283,1840.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Local Plus/SureFit/Connect,99284,2500.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Broomfield Hospital,Cigna / Great West,Local Plus/SureFit/Connect,99285,3070.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Broomfield Hospital,Denver Health Medical Plan,HighPoint,99281,301.86,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Broomfield Hospital,Denver Health Medical Plan,HighPoint,99282,569.75,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Broomfield Hospital,Denver Health Medical Plan,HighPoint,99283,1112.84,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Broomfield Hospital,Denver Health Medical Plan,HighPoint,99284,2617.41,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Broomfield Hospital,Denver Health Medical Plan,HighPoint,99285,4012.33,outpatient,facility,,,percent of total billed charges,4,Commercial,Denver Health Medical Plan,UCHealth
+Broomfield Hospital,First Health,Commercial,99281,414.18,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Broomfield Hospital,First Health,Commercial,99282,781.75,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Broomfield Hospital,First Health,Commercial,99283,1526.92,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Broomfield Hospital,First Health,Commercial,99284,3591.33,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Broomfield Hospital,First Health,Commercial,99285,5505.29,outpatient,facility,,,percent of total billed charges,4,Commercial,First Health,UCHealth
+Broomfield Hospital,Kaiser,PPO,99281,231.66,outpatient,facility,,,percent of total billed charges,2,Commercial,Kaiser,UCHealth
+Broomfield Hospital,Kaiser,PPO,99282,437.25,outpatient,facility,,,percent of total billed charges,2,Commercial,Kaiser,UCHealth
+Broomfield Hospital,Kaiser,PPO,99283,854.04,outpatient,facility,,,percent of total billed charges,2,Commercial,Kaiser,UCHealth
+Broomfield Hospital,Kaiser,PPO,99284,2008.71,outpatient,facility,,,percent of total billed charges,2,Commercial,Kaiser,UCHealth
+Broomfield Hospital,Kaiser,PPO,99285,3079.23,outpatient,facility,,,percent of total billed charges,4,Commercial,Kaiser,UCHealth
+Broomfield Hospital,Multiplan/PHCS,Commercial,99281,498.42,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Broomfield Hospital,Multiplan/PHCS,Commercial,99282,940.75,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Broomfield Hospital,Multiplan/PHCS,Commercial,99283,1837.48,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Broomfield Hospital,Multiplan/PHCS,Commercial,99284,4321.77,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Broomfield Hospital,Multiplan/PHCS,Commercial,99285,6625.01,outpatient,facility,,,percent of total billed charges,4,Commercial,MultiPlan,UCHealth
+Broomfield Hospital,Rocky Mountain Health Plan,Commercial,99281,358.02,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+Broomfield Hospital,Rocky Mountain Health Plan,Commercial,99282,675.75,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+Broomfield Hospital,Rocky Mountain Health Plan,Commercial,99283,1319.88,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+Broomfield Hospital,Rocky Mountain Health Plan,Commercial,99284,3104.37,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+Broomfield Hospital,Rocky Mountain Health Plan,Commercial,99285,4758.81,outpatient,facility,,,percent of total billed charges,4,Commercial,Rocky Mountain Health Plan,UCHealth
+Broomfield Hospital,Select Health,Individual ACA/Value Network,99281,989.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual ACA/Value Network,99282,1354.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual ACA/Value Network,99283,1854.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual ACA/Value Network,99284,2541.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual ACA/Value Network,99285,3057.0,outpatient,facility,,,case rate,4,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual Colorado Option,99281,883.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual Colorado Option,99282,1210.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual Colorado Option,99283,1658.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual Colorado Option,99284,2271.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Broomfield Hospital,Select Health,Individual Colorado Option,99285,2733.0,outpatient,facility,,,case rate,4,Commercial,Select Health,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99281,247.1,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99282,466.4,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99283,910.98,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99284,2142.62,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99285,3284.51,outpatient,facility,,,percent of total billed charges,4,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Tiered Benefits,99281,293.44,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Tiered Benefits,99282,553.85,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Tiered Benefits,99283,1081.78,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Tiered Benefits,99284,2544.37,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,Simplified Benefits Administration,Tiered Benefits,99285,3900.36,outpatient,facility,,,percent of total billed charges,4,Commercial,Simplified Benefits Administration,UCHealth
+Broomfield Hospital,United Healthcare,Broad Networks,99281,611.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Broad Networks,99282,1174.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Broad Networks,99283,2382.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Broad Networks,99284,4457.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Broad Networks,99285,6472.0,outpatient,facility,,,case rate,4,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Select Colorado,99281,480.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Select Colorado,99282,921.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Select Colorado,99283,1869.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Select Colorado,99284,3495.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Broomfield Hospital,United Healthcare,Select Colorado,99285,5076.0,outpatient,facility,,,case rate,4,Commercial,United Healthcare,UCHealth
+Denver Health,Aetna Healthcare,HMO/POS/PPO,99281,742.0,outpatient,facility,,,case rate,2,Commercial,Aetna,Denver Health
+Denver Health,Aetna Healthcare,HMO/POS/PPO,99282,1100.0,outpatient,facility,,,case rate,2,Commercial,Aetna,Denver Health
+Denver Health,Aetna Healthcare,HMO/POS/PPO,99283,1961.12,outpatient,facility,,,case rate,2,Commercial,Aetna,Denver Health
+Denver Health,Aetna Healthcare,HMO/POS/PPO,99284,3464.0,outpatient,facility,,,case rate,2,Commercial,Aetna,Denver Health
+Denver Health,Aetna Healthcare,HMO/POS/PPO,99285,7074.0,outpatient,facility,,,case rate,2,Commercial,Aetna,Denver Health
+Denver Health,Anthem Blue Cross Blue Shield,HMO/POS/PPO,99281,490.0,outpatient,facility,,,case rate,2,Commercial,Anthem,Denver Health
+Denver Health,Anthem Blue Cross Blue Shield,HMO/POS/PPO,99282,980.0,outpatient,facility,,,case rate,2,Commercial,Anthem,Denver Health
+Denver Health,Anthem Blue Cross Blue Shield,HMO/POS/PPO,99283,2156.0,outpatient,facility,,,case rate,2,Commercial,Anthem,Denver Health
+Denver Health,Anthem Blue Cross Blue Shield,HMO/POS/PPO,99284,4300.0,outpatient,facility,,,case rate,2,Commercial,Anthem,Denver Health
+Denver Health,Anthem Blue Cross Blue Shield,HMO/POS/PPO,99285,8490.0,outpatient,facility,,,case rate,2,Commercial,Anthem,Denver Health
+Denver Health,Cigna Healthcare,HMO/POS/PPO,99281,2178.0,outpatient,facility,,,case rate,2,Commercial,Cigna,Denver Health
+Denver Health,Cigna Healthcare,HMO/POS/PPO,99282,2178.0,outpatient,facility,,,case rate,2,Commercial,Cigna,Denver Health
+Denver Health,Cigna Healthcare,HMO/POS/PPO,99283,2178.0,outpatient,facility,,,case rate,2,Commercial,Cigna,Denver Health
+Denver Health,Cigna Healthcare,HMO/POS/PPO,99284,4024.0,outpatient,facility,,,case rate,2,Commercial,Cigna,Denver Health
+Denver Health,Cigna Healthcare,HMO/POS/PPO,99285,6146.71,outpatient,facility,,,percent of total billed charges,2,Commercial,Cigna,Denver Health
+Denver Health,Denver Health Employer Group,HMO/POS/PPO,99281,202.24,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,Denver Health
+Denver Health,Denver Health Employer Group,HMO/POS/PPO,99282,419.64,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,Denver Health
+Denver Health,Denver Health Employer Group,HMO/POS/PPO,99283,897.55,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,Denver Health
+Denver Health,Denver Health Employer Group,HMO/POS/PPO,99284,1505.82,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,Denver Health
+Denver Health,Denver Health Employer Group,HMO/POS/PPO,99285,2811.47,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,Denver Health
+Denver Health,United Healthcare,HMO/POS/PPO,99281,416.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,Denver Health
+Denver Health,United Healthcare,HMO/POS/PPO,99282,946.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,Denver Health
+Denver Health,United Healthcare,HMO/POS/PPO,99283,1658.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,Denver Health
+Denver Health,United Healthcare,HMO/POS/PPO,99284,3529.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,Denver Health
+Denver Health,United Healthcare,HMO/POS/PPO,99285,6106.55,outpatient,facility,,,percent of total billed charges,2,Commercial,United Healthcare,Denver Health
+Highlands Ranch Hospital,Aetna,Commercial,99281,513.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Highlands Ranch Hospital,Aetna,Commercial,99282,993.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Highlands Ranch Hospital,Aetna,Commercial,99283,1745.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Highlands Ranch Hospital,Aetna,Commercial,99284,3358.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+Highlands Ranch Hospital,Aetna,Commercial,99285,6045.0,outpatient,facility,,,case rate,4,Commercial,Aetna,UCHealth
+Highlands Ranch Hospital,Anthem,HMO/PPO/BP/Indemnity,99281,648.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem,HMO/PPO/BP/Indemnity,99282,648.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem,HMO/PPO/BP/Indemnity,99283,2177.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem,HMO/PPO/BP/Indemnity,99284,4768.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem,HMO/PPO/BP/Indemnity,99285,4768.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem CU Trust,Commercial,99281,264.09,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem CU Trust,Commercial,99282,498.47,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem CU Trust,Commercial,99283,973.61,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem CU Trust,Commercial,99284,2289.93,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem CU Trust,Commercial,99285,3510.32,outpatient,facility,,,percent of total billed charges,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99281,616.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99282,616.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99283,2068.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99284,4530.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99285,4530.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee,HMO/PPO,99281,456.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee,HMO/PPO,99282,456.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee,HMO/PPO,99283,1701.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee,HMO/PPO,99284,3278.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee,HMO/PPO,99285,3278.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee High Deductible Health Plan,PPO,99281,374.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee High Deductible Health Plan,PPO,99282,806.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee High Deductible Health Plan,PPO,99283,2122.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee High Deductible Health Plan,PPO,99284,3395.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Employee High Deductible Health Plan,PPO,99285,4734.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway,Commercial,99281,487.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway,Commercial,99282,487.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway,Commercial,99283,1818.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway,Commercial,99284,3502.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway,Commercial,99285,3502.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway Standard,Commercial,99281,237.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway Standard,Commercial,99282,510.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway Standard,Commercial,99283,1342.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway Standard,Commercial,99284,2148.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Anthem Pathway Standard,Commercial,99285,3001.0,outpatient,facility,,,case rate,4,Commercial,Anthem,UCHealth
+Highlands Ranch Hospital,Cigna,Colorado Rockies,99281,460.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Colorado Rockies,99282,804.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Colorado Rockies,99283,1721.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Colorado Rockies,99284,2640.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Colorado Rockies,99285,3787.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,HMO/OAP/PPO,99281,501.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,HMO/OAP/PPO,99282,876.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,HMO/OAP/PPO,99283,1880.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,HMO/OAP/PPO,99284,2882.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,HMO/OAP/PPO,99285,4134.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Local Plus/SureFit/Connect,99281,415.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Local Plus/SureFit/Connect,99282,725.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Local Plus/SureFit/Connect,99283,1554.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Local Plus/SureFit/Connect,99284,2383.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Cigna,Local Plus/SureFit/Connect,99285,3418.0,outpatient,facility,,,case rate,4,Commercial,Cigna,UCHealth
+Highlands Ranch Hospital,Denver Health Medical Plan,HighPoint,99281,421.2,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Highlands Ranch Hospital,Denver Health Medical Plan,HighPoint,99282,795.0,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Highlands Ranch Hospital,Denver Health Medical Plan,HighPoint,99283,1552.8,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Highlands Ranch Hospital,Denver Health Medical Plan,HighPoint,99284,3652.2,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+Highlands Ranch Hospital,Denver Health Medical Plan,HighPoint,99285,5598.6,outpatient,facility,,,percent of total billed charges,4,Commercial,Denver Health Medical Plan,UCHealth
+Highlands Ranch Hospital,First Health,Commercial,99281,414.18,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Highlands Ranch Hospital,First Health,Commercial,99282,781.75,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Highlands Ranch Hospital,First Health,Commercial,99283,1526.92,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Highlands Ranch Hospital,First Health,Commercial,99284,3591.33,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+Highlands Ranch Hospital,First Health,Commercial,99285,5505.29,outpatient,facility,,,percent of total billed charges,4,Commercial,First Health,UCHealth
+Highlands Ranch Hospital,Multiplan/PHCS,Commercial,99281,498.42,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Highlands Ranch Hospital,Multiplan/PHCS,Commercial,99282,940.75,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Highlands Ranch Hospital,Multiplan/PHCS,Commercial,99283,1837.48,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Highlands Ranch Hospital,Multiplan/PHCS,Commercial,99284,4321.77,outpatient,facility,,,percent of total billed charges,2,Commercial,MultiPlan,UCHealth
+Highlands Ranch Hospital,Multiplan/PHCS,Commercial,99285,6625.01,outpatient,facility,,,percent of total billed charges,4,Commercial,MultiPlan,UCHealth
+Highlands Ranch Hospital,Select Health,Individual Colorado Option,99281,248.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Individual Colorado Option,99282,320.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Individual Colorado Option,99283,646.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Individual Colorado Option,99284,1337.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Individual Colorado Option,99285,1608.0,outpatient,facility,,,case rate,4,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Value Network (Individual ACA),99281,278.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Value Network (Individual ACA),99282,359.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Value Network (Individual ACA),99283,723.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Value Network (Individual ACA),99284,1497.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Select Health,Value Network (Individual ACA),99285,1802.0,outpatient,facility,,,case rate,4,Commercial,Select Health,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99281,242.19,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99282,457.13,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99283,892.86,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99284,2100.02,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99285,3219.2,outpatient,facility,,,percent of total billed charges,4,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Tiered Benefits,99281,287.82,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Tiered Benefits,99282,543.25,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Tiered Benefits,99283,1061.08,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Tiered Benefits,99284,2495.67,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,Simplified Benefits Administration,Tiered Benefits,99285,3825.71,outpatient,facility,,,percent of total billed charges,4,Commercial,Simplified Benefits Administration,UCHealth
+Highlands Ranch Hospital,United Healthcare,Broad Networks,99281,633.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Broad Networks,99282,1090.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Broad Networks,99283,2342.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Broad Networks,99284,4260.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Broad Networks,99285,6592.0,outpatient,facility,,,case rate,4,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Select Colorado,99281,490.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Select Colorado,99282,842.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Select Colorado,99283,1810.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Select Colorado,99284,3283.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+Highlands Ranch Hospital,United Healthcare,Select Colorado,99285,5090.0,outpatient,facility,,,case rate,4,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,Aetna ASA,Commercial,99281,548.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna ASA,Commercial,99282,1065.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna ASA,Commercial,99283,1863.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna ASA,Commercial,99284,3599.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna ASA,Commercial,99285,6477.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna Core/Meritain,Commercial,99281,508.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna Core/Meritain,Commercial,99282,988.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna Core/Meritain,Commercial,99283,1728.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna Core/Meritain,Commercial,99284,3339.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Aetna Core/Meritain,Commercial,99285,6008.0,outpatient,facility,,,case rate,2,Commercial,Aetna,UCHealth
+University of Colorado Hospital,Anthem,HMO/PPO,99281,600.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem,HMO/PPO,99282,600.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem,HMO/PPO,99283,2050.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem,HMO/PPO,99284,3560.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem,HMO/PPO,99285,3560.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem CU Trust,Commercial,99281,159.19,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem CU Trust,Commercial,99282,292.58,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem CU Trust,Commercial,99283,580.57,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem CU Trust,Commercial,99284,1409.09,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem CU Trust,Commercial,99285,1903.55,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99281,570.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99282,570.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99283,1948.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99284,3382.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem City of Colorado Springs Employer Group,Commercial,99285,3382.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee,HMO/PPO,99281,301.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee,HMO/PPO,99282,702.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee,HMO/PPO,99283,1379.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee,HMO/PPO,99284,1881.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee,HMO/PPO,99285,2633.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee High Deductible Health Plan,PPO,99281,420.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee High Deductible Health Plan,PPO,99282,980.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee High Deductible Health Plan,PPO,99283,1924.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee High Deductible Health Plan,PPO,99284,2624.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Employee High Deductible Health Plan,PPO,99285,3494.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Indemnity,Commercial,99281,388.15,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Indemnity,Commercial,99282,713.37,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Indemnity,Commercial,99283,1415.56,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Indemnity,Commercial,99284,3435.68,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Indemnity,Commercial,99285,4641.29,outpatient,facility,,,percent of total billed charges,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Colorado Option,99281,265.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Colorado Option,99282,644.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Colorado Option,99283,1405.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Colorado Option,99284,2099.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Colorado Option,99285,2859.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Commercial,99281,508.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Commercial,99282,508.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Commercial,99283,1675.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Commercial,99284,2743.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway,Commercial,99285,2743.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway Individual/Small Group,Commercial,99281,436.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway Individual/Small Group,Commercial,99282,436.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway Individual/Small Group,Commercial,99283,1474.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway Individual/Small Group,Commercial,99284,2362.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Anthem Pathway Individual/Small Group,Commercial,99285,2362.0,outpatient,facility,,,case rate,2,Commercial,Anthem,UCHealth
+University of Colorado Hospital,Cigna,Broad Networks,99281,843.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Broad Networks,99282,843.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Broad Networks,99283,1782.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Broad Networks,99284,2954.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Broad Networks,99285,2954.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Colorado Rockies,99281,425.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Colorado Rockies,99282,743.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Colorado Rockies,99283,1591.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Colorado Rockies,99284,2440.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Colorado Rockies,99285,3501.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Local Plus/SureFit/Connect,99281,700.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Local Plus/SureFit/Connect,99282,700.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Local Plus/SureFit/Connect,99283,1479.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Local Plus/SureFit/Connect,99284,2452.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Cigna,Local Plus/SureFit/Connect,99285,2452.0,outpatient,facility,,,case rate,2,Commercial,Cigna,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,Denver Health Hospital Authority HMO,99281,349.8,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,Denver Health Hospital Authority HMO,99282,642.89,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,Denver Health Hospital Authority HMO,99283,1275.71,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,Denver Health Hospital Authority HMO,99284,3096.26,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,Denver Health Hospital Authority HMO,99285,4182.76,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,HighPoint,99281,244.2,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,HighPoint,99282,448.81,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,HighPoint,99283,890.59,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,HighPoint,99284,2161.54,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,Denver Health Medical Plan,HighPoint,99285,2920.04,outpatient,facility,,,percent of total billed charges,2,Commercial,Denver Health Medical Plan,UCHealth
+University of Colorado Hospital,First Health,Commercial,99281,462.0,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+University of Colorado Hospital,First Health,Commercial,99282,849.1,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+University of Colorado Hospital,First Health,Commercial,99283,1684.9,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+University of Colorado Hospital,First Health,Commercial,99284,4089.4,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+University of Colorado Hospital,First Health,Commercial,99285,5524.4,outpatient,facility,,,percent of total billed charges,2,Commercial,First Health,UCHealth
+University of Colorado Hospital,Kaiser,HMO,99281,305.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,HMO,99282,852.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,HMO,99283,1705.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,HMO,99284,3409.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,HMO,99285,6695.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,PPO,99281,305.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,PPO,99282,852.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,PPO,99283,1705.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,PPO,99284,3409.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser,PPO,99285,6695.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser Public Option,Commercial,99281,180.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser Public Option,Commercial,99282,504.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser Public Option,Commercial,99283,1009.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser Public Option,Commercial,99284,2017.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Kaiser Public Option,Commercial,99285,3962.0,outpatient,facility,,,case rate,2,Commercial,Kaiser,UCHealth
+University of Colorado Hospital,Midlands Choice,Commercial,99281,462.0,outpatient,facility,,,percent of total billed charges,2,Commercial,Midlands Choice,UCHealth
+University of Colorado Hospital,Midlands Choice,Commercial,99282,849.1,outpatient,facility,,,percent of total billed charges,2,Commercial,Midlands Choice,UCHealth
+University of Colorado Hospital,Midlands Choice,Commercial,99283,1684.9,outpatient,facility,,,percent of total billed charges,2,Commercial,Midlands Choice,UCHealth
+University of Colorado Hospital,Midlands Choice,Commercial,99284,4089.4,outpatient,facility,,,percent of total billed charges,2,Commercial,Midlands Choice,UCHealth
+University of Colorado Hospital,Midlands Choice,Commercial,99285,5524.4,outpatient,facility,,,percent of total billed charges,2,Commercial,Midlands Choice,UCHealth
+University of Colorado Hospital,Multiplan,Commercial,99281,480.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,Multiplan,Commercial,99282,1164.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,Multiplan,Commercial,99283,1918.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,Multiplan,Commercial,99284,5188.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,Multiplan,Commercial,99285,7390.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,PHCS,Commercial,99281,443.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,PHCS,Commercial,99282,1075.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,PHCS,Commercial,99283,1772.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,PHCS,Commercial,99284,4808.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,PHCS,Commercial,99285,6834.0,outpatient,facility,,,case rate,2,Commercial,MultiPlan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Colorado Option,99281,215.42,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Colorado Option,99282,395.92,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Colorado Option,99283,785.64,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Colorado Option,99284,1906.83,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Colorado Option,99285,2575.95,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Commercial,99281,336.6,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Commercial,99282,618.63,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Commercial,99283,1227.57,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Commercial,99284,2979.42,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Rocky Mountain Health Plan,Commercial,99285,4024.92,outpatient,facility,,,percent of total billed charges,2,Commercial,Rocky Mountain Health Plan,UCHealth
+University of Colorado Hospital,Select Health,Individual ACA,99281,241.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual ACA,99282,311.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual ACA,99283,628.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual ACA,99284,1299.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual ACA,99285,1564.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual Colorado Option,99281,217.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual Colorado Option,99282,280.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual Colorado Option,99283,566.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual Colorado Option,99284,1171.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Select Health,Individual Colorado Option,99285,1409.0,outpatient,facility,,,case rate,2,Commercial,Select Health,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99281,265.98,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99282,488.84,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99283,970.02,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99284,2354.33,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),99285,3180.48,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Tiered Benefits,99281,283.8,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Tiered Benefits,99282,521.59,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Tiered Benefits,99283,1035.01,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Tiered Benefits,99284,2512.06,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,Simplified Benefits Administration,Tiered Benefits,99285,3393.56,outpatient,facility,,,percent of total billed charges,2,Commercial,Simplified Benefits Administration,UCHealth
+University of Colorado Hospital,United Healthcare,Broad Networks,99281,628.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Broad Networks,99282,1635.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Broad Networks,99283,2408.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Broad Networks,99284,4683.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Broad Networks,99285,6497.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Navigate/Charter/Core,99281,540.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Navigate/Charter/Core,99282,1405.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Navigate/Charter/Core,99283,2069.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Navigate/Charter/Core,99284,4025.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Navigate/Charter/Core,99285,5584.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Select Colorado,99281,491.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Select Colorado,99282,1278.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Select Colorado,99283,1883.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Select Colorado,99284,3662.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth
+University of Colorado Hospital,United Healthcare,Select Colorado,99285,5080.0,outpatient,facility,,,case rate,2,Commercial,United Healthcare,UCHealth

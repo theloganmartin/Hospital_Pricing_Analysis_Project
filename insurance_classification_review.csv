@@ -1,0 +1,66 @@
+payer_name,plan_name,pricing_records,hospital_count,insurance_type,standardized_payer
+Aetna,Commercial,10,2,Commercial,Aetna
+Aetna,Medicare Advantage,15,3,Non-commercial,Aetna
+Aetna ASA,Commercial,5,1,Commercial,Aetna
+Aetna Core/Meritain,Commercial,5,1,Commercial,Aetna
+Aetna Healthcare,HMO/POS/PPO,5,1,Commercial,Aetna
+Aetna Healthcare,Medicare Advantage,5,1,Non-commercial,Aetna
+Anthem,HMO/PPO,5,1,Commercial,Anthem
+Anthem,HMO/PPO/BP,5,1,Commercial,Anthem
+Anthem,HMO/PPO/BP/Indemnity,5,1,Commercial,Anthem
+Anthem,Medicare Advantage,15,3,Non-commercial,Anthem
+Anthem Blue Cross Blue Shield,HMO/POS/PPO,5,1,Commercial,Anthem
+Anthem CU Trust,Commercial,15,3,Commercial,Anthem
+Anthem City of Colorado Springs Employer Group,Commercial,15,3,Commercial,Anthem
+Anthem Employee,HMO,5,1,Commercial,Anthem
+Anthem Employee,HMO/PPO,10,2,Commercial,Anthem
+Anthem Employee High Deductible Health Plan,PPO,15,3,Commercial,Anthem
+Anthem Indemnity,Commercial,5,1,Commercial,Anthem
+Anthem Pathway,Colorado Option,5,1,Commercial,Anthem
+Anthem Pathway,Commercial,15,3,Commercial,Anthem
+Anthem Pathway Individual/Small Group,Commercial,5,1,Commercial,Anthem
+Anthem Pathway Standard,Commercial,5,1,Commercial,Anthem
+CMS,Medicare,20,4,Non-commercial,CMS
+Cigna,Broad Networks,5,1,Commercial,Cigna
+Cigna,Colorado Rockies,10,2,Commercial,Cigna
+Cigna,HMO/OAP/PPO,5,1,Commercial,Cigna
+Cigna,Local Plus/SureFit/Connect,10,2,Commercial,Cigna
+Cigna,Medicare Advantage,5,1,Non-commercial,Cigna
+Cigna / Great West,Colorado Rockies,5,1,Commercial,Cigna
+Cigna / Great West,HMO/OAP/PPO,5,1,Commercial,Cigna
+Cigna / Great West,Local Plus/SureFit/Connect,5,1,Commercial,Cigna
+Cigna Healthcare,HMO/POS/PPO,5,1,Commercial,Cigna
+Colorado Community Health Alliance (CCHA),Behavioral Health RAE,5,1,Non-commercial,Colorado Community Health Alliance (CCHA)
+Denver Health Employer Group,HMO/POS/PPO,5,1,Commercial,Denver Health Medical Plan
+Denver Health Medical Plan,Denver Health Hospital Authority HMO,5,1,Commercial,Denver Health Medical Plan
+Denver Health Medical Plan,Denver Health Medical Plan,10,2,Uncertain,Denver Health Medical Plan
+Denver Health Medical Plan,Elevate,15,3,Uncertain,Denver Health Medical Plan
+Denver Health Medical Plan,HighPoint,15,3,Commercial,Denver Health Medical Plan
+Denver Health Medical Plan,Medicaid Choice,5,1,Non-commercial,Denver Health Medical Plan
+Denver Health Medical Plan,Medicare Advantage,15,3,Non-commercial,Denver Health Medical Plan
+Denver Health Medical Plan Elevate,HMO/POS/PPO,5,1,Uncertain,Denver Health Medical Plan
+Devoted Health,Medicare Advantage,5,1,Non-commercial,Devoted Health
+First Health,Commercial,15,3,Commercial,First Health
+Humana,Medicare Advantage,15,3,Non-commercial,Humana
+Kaiser,HMO,5,1,Commercial,Kaiser
+Kaiser,Medicare Advantage,5,1,Non-commercial,Kaiser
+Kaiser,PPO,10,2,Commercial,Kaiser
+Kaiser Public Option,Commercial,5,1,Commercial,Kaiser
+Midlands Choice,Commercial,5,1,Commercial,Midlands Choice
+Multiplan,Commercial,5,1,Commercial,MultiPlan
+Multiplan/PHCS,Commercial,10,2,Commercial,MultiPlan
+PHCS,Commercial,5,1,Commercial,MultiPlan
+Rocky Mountain Health Plan,Colorado Option,5,1,Commercial,Rocky Mountain Health Plan
+Rocky Mountain Health Plan,Commercial,10,2,Commercial,Rocky Mountain Health Plan
+Select Health,Individual ACA,5,1,Commercial,Select Health
+Select Health,Individual ACA/Value Network,5,1,Commercial,Select Health
+Select Health,Individual Colorado Option,15,3,Commercial,Select Health
+Select Health,Medicare Advantage,15,3,Non-commercial,Select Health
+Select Health,Value Network (Individual ACA),5,1,Commercial,Select Health
+Simplified Benefits Administration,Narrow Network Exclusive Plan (EPO),15,3,Commercial,Simplified Benefits Administration
+Simplified Benefits Administration,Tiered Benefits,15,3,Commercial,Simplified Benefits Administration
+United Healthcare,Broad Networks,15,3,Commercial,United Healthcare
+United Healthcare,HMO/POS/PPO,5,1,Commercial,United Healthcare
+United Healthcare,Medicare Advantage,15,3,Non-commercial,United Healthcare
+United Healthcare,Navigate/Charter/Core,5,1,Commercial,United Healthcare
+United Healthcare,Select Colorado,15,3,Commercial,United Healthcare
